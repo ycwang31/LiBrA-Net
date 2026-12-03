@@ -5,6 +5,8 @@
 <p>
   <a href="https://arxiv.org/abs/2605.11508"><img src="https://img.shields.io/badge/Paper-arXiv-b31b1b.svg?logo=arxiv&logoColor=white" alt="Paper"></a>
   <a href="https://pan.baidu.com/s/1Zp8p0xtcmW2Fchs45gAyqg?pwd=4rh5"><img src="https://img.shields.io/badge/Dataset-UHV--4K-2932e1.svg?logo=baidu&logoColor=white" alt="UHV-4K Dataset"></a>
+  <a href="https://pan.baidu.com/s/1Mp7a3xyVvERb96YadHV-tg?pwd=zdg5"><img src="https://img.shields.io/badge/Dataset-UHV--4K-2932e1.svg?logo=baidu&logoColor=white" alt="Weights"></a>
+
 </p>
 
 <p>
@@ -45,6 +47,8 @@
 - **Resolution-decoupled design**: spatial–color and temporal bilateral sub-grids are predicted at a fixed low resolution, so prediction cost does not grow with the output size.
 - **Lie-algebraic fusion**: coefficients are fused in $\mathfrak{gl}(3)$ and mapped to invertible GL(3) transforms via a Cayley parameterization.
 - **Real-time 4K**: 25 FPS at native 4K on a single GPU with only 6.12 M parameters, and still runs at 8K.
+- **Open-source code & weights**: full training/inference code and pretrained weights are publicly released—welcome to use and build upon them!
+
 
 ## 📖 Abstract
 
